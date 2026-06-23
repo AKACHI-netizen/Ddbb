@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirastore — لوحة التحكم</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-icon">✦</span>
+                <span class="brand-text">Kirastore</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="admin.html" class="nav-link active">التحكم</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="admin-section">
+        <div class="section-header">
+            <h2>لوحة التحكم</h2>
+            <p>أضف، عدل، أو احذف منتجاتك بسهولة</p>
+        </div>
+
+        <div class="admin-layout">
+            <!-- فورم الإضافة -->
+            <div class="admin-card form-card">
+                <h3>إضافة منتج جديد</h3>
+                <form id="productForm">
+                    <div class="form-group">
+                        <label>اسم المنتج</label>
+                        <input type="text" id="productName" placeholder="مثلاً: حقيبة جلدية" required>
+                    </div>
+                    <div class="form-group">
+                        <label>السعر (ريال)</label>
+                        <input type="number" id="productPrice" placeholder="مثلاً: 149" required>
+                    </div>
+                    <div class="form-group">
+                        <label>رابط الصورة</label>
+                        <input type="url" id="productImage" placeholder="https://example.com/photo.jpg">
+                    </div>
+                    <div class="form-group">
+                        <label>وصف قصير</label>
+                        <textarea id="productDesc" rows="2" placeholder="وصف المنتج..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <span>+</span> إضافة المنتج
+                    </button>
+                </form>
+            </div>
+
+            <!-- قائمة المنتجات المضافة -->
+            <div class="admin-card list-card">
+                <h3>المنتجات المضافة</h3>
+                <div class="admin-products" id="adminProducts">
+                    <!-- تظهر هنا -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="brand-icon">✦</span>
+                <span>Kirastore</span>
+            </div>
+            <p>© 2026 — صنع بحب</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
